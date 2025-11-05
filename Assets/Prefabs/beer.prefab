@@ -851,6 +851,7 @@ GameObject:
   - component: {fileID: 2585832878549007110}
   - component: {fileID: 7787795642838093221}
   - component: {fileID: 3969550455731867849}
+  - component: {fileID: -5937950226246734179}
   m_Layer: 0
   m_Name: beer
   m_TagString: Beer
@@ -867,7 +868,7 @@ Transform:
   m_GameObject: {fileID: 2929989451507573180}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.6922607, y: 2.19, z: 16.18643}
+  m_LocalPosition: {x: -2.3602128, y: 2.165075, z: 15.82}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -927,6 +928,33 @@ MonoBehaviour:
   - {fileID: 5583189818353935343}
   - {fileID: 5735855137385107554}
   - {fileID: 7085670052161073267}
+--- !u!54 &-5937950226246734179
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2929989451507573180}
+  serializedVersion: 5
+  m_Mass: 70
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &3892328441498732746
 GameObject:
   m_ObjectHideFlags: 0

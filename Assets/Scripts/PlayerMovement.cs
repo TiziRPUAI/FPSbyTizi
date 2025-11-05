@@ -14,8 +14,9 @@ public class PlayerMovement : MonoBehaviour
 
     Vector3 velocity;
     bool isGrounded;
-    bool isMoving;
     private Vector3 lastPosition = new Vector3(0f,0f,0f);
+    private Vector2 movementInput;
+    private bool isMoving;
 
     void Start()
     {
@@ -45,14 +46,9 @@ public class PlayerMovement : MonoBehaviour
         velocity.y += gravity * Time.deltaTime;
         controller.Move(velocity * Time.deltaTime);
 
-        if (lastPosition != gameObject.transform.position && isGrounded)
-        {
-            isMoving = true;
-        }
-        else
-        {
-            isMoving = false;
-        }
         lastPosition = gameObject.transform.position;
+
+        movementInput = new Vector2(x, z);
+        isMoving = (movementInput.magnitude > 0.01f);
     }
 }
